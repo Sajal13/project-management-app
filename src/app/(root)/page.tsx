@@ -1,5 +1,5 @@
-import CategoryItems from '@/components/pages/category/CategoryItems';
+import HomepageContainer from '@/components/pages/home/HomepageContainer';
 
 export default function Home() {
-  return <CategoryItems />;
+  return <HomepageContainer />;
 }

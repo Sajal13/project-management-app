@@ -10,8 +10,8 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Product Management App',
-    template: '%s | Product Management App'
+    default: 'Ecom.ai',
+    template: '%s | Ecom.ai'
   },
   description:
     'A modern product management dashboard built with Next.js, Redux Toolkit, and Tailwind CSS — enabling users to browse, create, edit, view, and delete products with a clean and responsive UI.',
